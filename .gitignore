@@ -1,0 +1,29 @@
+# venv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS мусор
+.DS_Store
+Thumbs.db
+
+# env / секреты
+.env
+
+# База и логи
+/data/*.db
+*.log
+logs/
